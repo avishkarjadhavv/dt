@@ -1,0 +1,630 @@
+/* ==================================
+   CampusHub Network CSS
+   File: css/network.css
+================================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+body{
+
+    background:#f4f7fb;
+    color:#222;
+
+}
+
+
+
+/* ================= NAVBAR ================= */
+
+
+header{
+
+    background:white;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+nav{
+
+    width:92%;
+
+    height:75px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#1565C0;
+
+}
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+
+.search-box{
+
+    width:40%;
+
+    background:#f1f4f9;
+
+    border-radius:30px;
+
+    padding:12px 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+
+.search-box input{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    width:100%;
+
+    font-size:15px;
+
+}
+
+
+
+
+.icons{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+.icons a{
+
+    color:#555;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+
+.icons a:hover{
+
+    color:#1565C0;
+
+}
+
+
+
+
+/* ================= CONTAINER ================= */
+
+
+.network-container{
+
+    width:92%;
+
+    margin:40px auto;
+
+}
+
+
+
+/* ================= HEADER SECTION ================= */
+
+
+.network-header{
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #1565C0,
+
+    #42A5F5
+
+    );
+
+    color:white;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+}
+
+
+
+.network-header h1{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.network-header p{
+
+    font-size:18px;
+
+    opacity:.9;
+
+}
+
+
+
+.network-stats{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:80px;
+
+    margin-top:40px;
+
+}
+
+
+
+.network-stats div{
+
+    text-align:center;
+
+}
+
+
+.network-stats h2{
+
+    font-size:35px;
+
+}
+
+
+
+/* ================= STUDENTS ================= */
+
+
+.students-section{
+
+    margin-top:50px;
+
+}
+
+
+
+.students-section h2,
+.internships h2,
+.clubs h2{
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.student-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(230px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.student-card{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.student-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.student-card img{
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+
+
+.student-card h3{
+
+    margin-top:15px;
+
+}
+
+
+
+.student-card p{
+
+    color:#1565C0;
+
+    margin:8px;
+
+}
+
+
+
+.student-card span{
+
+    display:block;
+
+    color:#777;
+
+    font-size:13px;
+
+    min-height:40px;
+
+}
+
+
+
+.student-card button{
+
+    margin-top:20px;
+
+    padding:12px 30px;
+
+    border:none;
+
+    background:#1565C0;
+
+    color:white;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.student-card button:hover{
+
+    background:#0D47A1;
+
+}
+
+
+
+
+
+/* ================= INTERNSHIPS ================= */
+
+
+.internships{
+
+    margin-top:60px;
+
+}
+
+
+
+.internship-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.internship-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.internship-card i{
+
+    font-size:45px;
+
+    color:#1565C0;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.internship-card h3{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.internship-card p{
+
+    color:#777;
+
+}
+
+
+
+.internship-card button{
+
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    background:#1565C0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* ================= CLUBS ================= */
+
+
+.clubs{
+
+    margin-top:60px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.club-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+.club{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.club:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.club i{
+
+    font-size:45px;
+
+    color:#1565C0;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.club p{
+
+    color:#777;
+
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+@media(max-width:900px){
+
+
+.search-box{
+
+    width:50%;
+
+}
+
+
+.network-stats{
+
+    gap:30px;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:650px){
+
+
+nav{
+
+    width:95%;
+
+}
+
+
+.logo{
+
+    font-size:22px;
+
+}
+
+
+.search-box{
+
+    display:none;
+
+}
+
+
+.network-header{
+
+    padding:35px 20px;
+
+}
+
+
+
+.network-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.network-stats{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.network-container{
+
+    width:95%;
+
+}
+
+
+}

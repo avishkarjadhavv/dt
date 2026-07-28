@@ -1,0 +1,536 @@
+/* ===========================
+   CampusHub Login Page
+   File: css/login.css
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#1565C0,#42A5F5);
+
+    overflow:hidden;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    min-height:700px;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+/* LEFT SIDE */
+
+.left{
+
+    background:linear-gradient(135deg,#1565C0,#1E88E5);
+
+    color:white;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    animation:slideLeft 1s;
+
+}
+
+.left h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.left h2{
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+}
+
+.left p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+}
+
+.left img{
+
+    width:100%;
+
+    margin-top:40px;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+
+}
+
+/* RIGHT SIDE */
+
+.right{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f7f9fc;
+
+    padding:40px;
+
+}
+
+.login-box{
+
+    width:100%;
+
+    max-width:420px;
+
+    animation:slideRight 1s;
+
+}
+
+.login-box h2{
+
+    text-align:center;
+
+    font-size:34px;
+
+    color:#1565C0;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:35px;
+
+}
+
+/* INPUT */
+
+.inputBox{
+
+    position:relative;
+
+    margin-bottom:22px;
+
+}
+
+.inputBox input{
+
+    width:100%;
+
+    padding:16px 50px;
+
+    border-radius:12px;
+
+    border:2px solid #ddd;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.inputBox input:focus{
+
+    border-color:#1565C0;
+
+    box-shadow:0 0 8px rgba(21,101,192,.2);
+
+}
+
+.inputBox i{
+
+    position:absolute;
+
+    left:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#1565C0;
+
+}
+
+#togglePassword{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#777;
+
+}
+
+/* OPTIONS */
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    font-size:14px;
+
+}
+
+.options label{
+
+    display:flex;
+
+    gap:6px;
+
+    align-items:center;
+
+}
+
+.options a{
+
+    text-decoration:none;
+
+    color:#1565C0;
+
+}
+
+/* LOGIN BUTTON */
+
+.loginBtn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1565C0;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.loginBtn:hover{
+
+    background:#0D47A1;
+
+    transform:translateY(-2px);
+
+}
+
+/* DIVIDER */
+
+.divider{
+
+    text-align:center;
+
+    margin:28px 0;
+
+    color:#999;
+
+    position:relative;
+
+}
+
+.divider::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:42%;
+
+    height:1px;
+
+    background:#ddd;
+
+    left:0;
+
+    top:50%;
+
+}
+
+.divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:42%;
+
+    height:1px;
+
+    background:#ddd;
+
+    right:0;
+
+    top:50%;
+
+}
+
+/* SOCIAL BUTTONS */
+
+.google,
+.microsoft{
+
+    width:100%;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    border:none;
+
+    margin-bottom:15px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.google{
+
+    background:white;
+
+    border:2px solid #ddd;
+
+}
+
+.google:hover{
+
+    background:#f2f2f2;
+
+}
+
+.microsoft{
+
+    background:#222;
+
+    color:white;
+
+}
+
+.microsoft:hover{
+
+    background:#000;
+
+}
+
+.google i,
+.microsoft i{
+
+    margin-right:10px;
+
+}
+
+/* SIGNUP */
+
+.signup{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.signup a{
+
+    text-decoration:none;
+
+    color:#1565C0;
+
+    font-weight:600;
+
+}
+
+/* DEMO */
+
+.demo{
+
+    margin-top:30px;
+
+    background:#E3F2FD;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    color:#333;
+
+}
+
+.demo h4{
+
+    margin-bottom:10px;
+
+    color:#1565C0;
+
+}
+
+/* ANIMATIONS */
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+.container{
+
+    grid-template-columns:1fr;
+
+}
+
+.left{
+
+    display:none;
+
+}
+
+.right{
+
+    padding:30px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.login-box{
+
+    max-width:100%;
+
+}
+
+.login-box h2{
+
+    font-size:28px;
+
+}
+
+.inputBox input{
+
+    padding:15px 45px;
+
+}
+
+.options{
+
+    flex-direction:column;
+
+    gap:12px;
+
+    align-items:flex-start;
+
+}
+
+}

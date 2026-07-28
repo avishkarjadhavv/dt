@@ -1,0 +1,490 @@
+/* =====================================
+   CampusHub Messages CSS
+   File: css/messages.css
+===================================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f4f7fb;
+
+    color:#222;
+
+}
+
+
+
+
+
+/* ================= NAVBAR ================= */
+
+
+header{
+
+    background:white;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+nav{
+
+    width:92%;
+
+    height:75px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.logo{
+
+    font-size:28px;
+
+    color:#1565C0;
+
+    font-weight:700;
+
+}
+
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+
+.nav-links a{
+
+    color:#555;
+
+    font-size:20px;
+
+    text-decoration:none;
+
+}
+
+
+
+
+
+/* ================= MESSAGE CONTAINER ================= */
+
+
+.message-container{
+
+    width:92%;
+
+    height:80vh;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:320px 1fr;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+
+
+
+/* ================= USERS PANEL ================= */
+
+
+.users-panel{
+
+    border-right:1px solid #ddd;
+
+    padding:25px;
+
+}
+
+
+
+.users-panel h2{
+
+    color:#1565C0;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.user:hover,
+.user.active{
+
+    background:#E3F2FD;
+
+}
+
+
+
+.user img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+}
+
+
+
+.user h3{
+
+    font-size:16px;
+
+}
+
+
+
+.user p{
+
+    color:#4CAF50;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+/* ================= CHAT PANEL ================= */
+
+
+.chat-panel{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+
+
+
+.chat-header{
+
+    padding:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+.chat-header img{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+}
+
+
+
+.chat-header p{
+
+    color:#4CAF50;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+/* ================= CHAT BOX ================= */
+
+
+.chat-box{
+
+    flex:1;
+
+    padding:25px;
+
+    overflow-y:auto;
+
+    background:#f8fbff;
+
+}
+
+
+
+
+
+.message{
+
+    max-width:65%;
+
+    padding:15px 20px;
+
+    margin-bottom:20px;
+
+    border-radius:20px;
+
+    position:relative;
+
+}
+
+
+
+.message span{
+
+    display:block;
+
+    font-size:11px;
+
+    margin-top:8px;
+
+    opacity:.7;
+
+}
+
+
+
+.sent{
+
+    background:#1565C0;
+
+    color:white;
+
+    margin-left:auto;
+
+    border-bottom-right-radius:5px;
+
+}
+
+
+
+.received{
+
+    background:white;
+
+    box-shadow:
+
+    0 5px 15px rgba(0,0,0,.08);
+
+    border-bottom-left-radius:5px;
+
+}
+
+
+
+
+
+/* ================= INPUT ================= */
+
+
+.message-input{
+
+    display:flex;
+
+    padding:20px;
+
+    gap:15px;
+
+    border-top:1px solid #ddd;
+
+}
+
+
+
+.message-input input{
+
+    flex:1;
+
+    padding:15px 20px;
+
+    border-radius:30px;
+
+    border:2px solid #ddd;
+
+    outline:none;
+
+}
+
+
+
+.message-input input:focus{
+
+    border-color:#1565C0;
+
+}
+
+
+
+.message-input button{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#1565C0;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+@media(max-width:850px){
+
+
+.message-container{
+
+    grid-template-columns:1fr;
+
+    height:auto;
+
+}
+
+
+
+.users-panel{
+
+    display:none;
+
+}
+
+
+
+.chat-panel{
+
+    height:80vh;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.message-container{
+
+    width:95%;
+
+}
+
+
+
+.message{
+
+    max-width:85%;
+
+}
+
+
+
+nav{
+
+    width:95%;
+
+}
+
+
+
+.logo{
+
+    font-size:22px;
+
+}
+
+
+}

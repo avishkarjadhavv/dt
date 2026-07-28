@@ -1,0 +1,392 @@
+/* =====================================
+   CampusHub Wishlist CSS
+   File: css/wishlist.css
+===================================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f4f7fb;
+
+    color:#222;
+
+}
+
+
+
+
+/* ================= NAVBAR ================= */
+
+
+header{
+
+    background:white;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+nav{
+
+    width:92%;
+
+    height:75px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.logo{
+
+    color:#1565C0;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+
+.nav-links{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:#555;
+
+    font-weight:500;
+
+}
+
+
+
+
+
+/* ================= CONTAINER ================= */
+
+
+.wishlist-container{
+
+    width:92%;
+
+    margin:50px auto;
+
+}
+
+
+
+.wishlist-container h1{
+
+    text-align:center;
+
+    font-size:40px;
+
+    color:#1565C0;
+
+}
+
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:#777;
+
+    margin:10px 0 40px;
+
+}
+
+
+
+
+/* ================= PRODUCTS ================= */
+
+
+.wishlist-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+
+.wishlist-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.wishlist-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.wishlist-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+
+
+
+.wishlist-info{
+
+    padding:25px;
+
+}
+
+
+
+.wishlist-info h3{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.wishlist-price{
+
+    color:#1565C0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+
+
+.wishlist-info p{
+
+    color:#666;
+
+    margin:8px 0;
+
+}
+
+
+
+
+
+/* ================= BUTTONS ================= */
+
+
+.card-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+
+
+.view-btn{
+
+    flex:1;
+
+    padding:12px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:#1565C0;
+
+    color:white;
+
+    border-radius:25px;
+
+}
+
+
+
+.remove-btn{
+
+    padding:12px 18px;
+
+    border:none;
+
+    background:#ffebee;
+
+    color:red;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* ================= EMPTY STATE ================= */
+
+
+.empty{
+
+    display:none;
+
+    text-align:center;
+
+    margin-top:80px;
+
+}
+
+
+
+.empty i{
+
+    font-size:70px;
+
+    color:#1565C0;
+
+}
+
+
+
+.empty h2{
+
+    margin:20px;
+
+}
+
+
+
+.empty p{
+
+    color:#777;
+
+}
+
+
+
+.empty a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 30px;
+
+    background:#1565C0;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+}
+
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+@media(max-width:600px){
+
+
+nav{
+
+    width:95%;
+
+}
+
+
+.logo{
+
+    font-size:22px;
+
+}
+
+
+.wishlist-container{
+
+    width:95%;
+
+}
+
+
+.wishlist-container h1{
+
+    font-size:30px;
+
+}
+
+
+}
